@@ -4,9 +4,9 @@
 **Section:** G8  
 
 **Members:**
-Gerzon, Ythan Erik Jon     - Business Analyst
-Creus, Dan Albert             - Scrum Master
-Despues. Charlz David      - Product Owner    
+- Gerzon, Ythan Erik Jon     - **Business Analyst**
+- Creus, Dan Albert             - **Scrum Master**
+- Despues. Charlz David      - **Product Owner**  
 
 ---
 
